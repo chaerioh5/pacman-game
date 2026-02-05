@@ -1,2 +1,0 @@
-
-51a928eddb3f4847bc85153fb9f82d318299cf74	{"key":"make-fetch-happen:request-cache:https://npm.pkg.github.com/@wanteddev%2fwds-theme","integrity":"sha512-GYwL6r76ogtakZNoZVQq3DySrCjoNAylTUY16FLNs7tKGJk3IchUkPRZzgmn18In3ZFRVsuAvqoWYztH5dUkdw==","time":1770283719550,"size":56537,"metadata":{"time":1770283719527,"url":"https://npm.pkg.github.com/@wanteddev%2fwds-theme","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"application/json; charset=utf-8","date":"Thu, 05 Feb 2026 09:28:39 GMT"},"options":{"compress":true}}}
