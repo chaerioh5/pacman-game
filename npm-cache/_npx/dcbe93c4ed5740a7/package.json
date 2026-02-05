@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@wanteddev/wds-mcp": "^0.0.7"
+  },
+  "_npx": {
+    "packages": [
+      "@wanteddev/wds-mcp@latest"
+    ]
+  }
+}

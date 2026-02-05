@@ -1,0 +1,2 @@
+
+38c1eab8cbaf09aca36703ed884db8e7907ff1da	{"key":"make-fetch-happen:request-cache:https://npm.pkg.github.com/@wanteddev%2fwds-icon","integrity":"sha512-U9+DRaKBH3Zm5kfYWP/ATrIrd9Q1p2LZIo3xtoo5GQhfJytaBKcMFl8213bZovWhs0+dJi19+dvww10S4TfT+g==","time":1770283719562,"size":111308,"metadata":{"time":1770283719543,"url":"https://npm.pkg.github.com/@wanteddev%2fwds-icon","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"application/json; charset=utf-8","date":"Thu, 05 Feb 2026 09:28:39 GMT"},"options":{"compress":true}}}
